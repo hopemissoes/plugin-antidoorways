@@ -1,0 +1,439 @@
+/**
+ * Admin Styles - Hapvida Banco Anti-Doorway
+ */
+
+/* ==================================
+   TABS INTERFACE
+   ================================== */
+
+.hbd-tabs {
+    margin-top: 20px;
+}
+
+.hbd-tabs-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    border-bottom: 1px solid #ccc;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+.hbd-tabs-nav li {
+    margin: 0;
+}
+
+.hbd-tabs-nav li a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    background: #f0f0f1;
+    border: 1px solid #ccc;
+    border-bottom: none;
+    border-radius: 4px 4px 0 0;
+    color: #2c3338;
+    transition: background 0.2s;
+}
+
+.hbd-tabs-nav li a:hover {
+    background: #fff;
+}
+
+.hbd-tabs-nav li.ui-tabs-active a {
+    background: #fff;
+    font-weight: bold;
+    color: #2271b1;
+}
+
+.hbd-tab-content {
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+/* ==================================
+   REPEATER FIELDS
+   ================================== */
+
+.hbd-repeater-item {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: #fafafa;
+}
+
+.hbd-item-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px;
+    background: #f0f0f1;
+    border-bottom: 1px solid #ddd;
+    cursor: move;
+}
+
+.hbd-item-header h4 {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hbd-item-header .dashicons-move {
+    color: #999;
+}
+
+.hbd-item-content {
+    padding: 20px;
+}
+
+.hbd-remove-diferencial,
+.hbd-remove-item {
+    color: #b32d2e !important;
+}
+
+.hbd-remove-diferencial:hover,
+.hbd-remove-item:hover {
+    color: #dc3232 !important;
+}
+
+/* Sortable placeholder */
+.ui-sortable-placeholder {
+    border: 2px dashed #2271b1;
+    background: #f0f6fc;
+    visibility: visible !important;
+    height: 100px;
+    margin: 10px 0;
+}
+
+/* ==================================
+   BADGES
+   ================================== */
+
+.hbd-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.hbd-badge-green {
+    background: #d4edda;
+    color: #155724;
+}
+
+.hbd-badge-blue {
+    background: #cfe2ff;
+    color: #084298;
+}
+
+.hbd-badge-orange {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.hbd-badge-success {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.hbd-badge-warning {
+    background: #fff3cd;
+    color: #664d03;
+}
+
+.hbd-badge-draft {
+    background: #e2e3e5;
+    color: #41464b;
+}
+
+.hbd-badge-info {
+    background: #cff4fc;
+    color: #055160;
+}
+
+/* ==================================
+   SCORE DISPLAY
+   ================================== */
+
+.hbd-score-high {
+    color: #2d7a2d;
+    font-weight: bold;
+}
+
+.hbd-score-medium {
+    color: #cc8800;
+    font-weight: bold;
+}
+
+.hbd-score-low {
+    color: #c00;
+    font-weight: bold;
+}
+
+/* ==================================
+   COLUMNS CUSTOMIZATION
+   ================================== */
+
+.column-hbd_estado {
+    width: 60px;
+}
+
+.column-hbd_tipo_rede {
+    width: 120px;
+}
+
+.column-hbd_status {
+    width: 130px;
+}
+
+.column-hbd_score {
+    width: 80px;
+    text-align: center;
+}
+
+.column-hbd_validacao {
+    width: 80px;
+    text-align: center;
+}
+
+.column-hbd_stats {
+    width: 100px;
+}
+
+/* ==================================
+   VALIDATION SIDEBAR
+   ================================== */
+
+.hbd-validacao-sidebar {
+    font-size: 13px;
+}
+
+.hbd-score-box {
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.hbd-score-box.hbd-score-high {
+    background: #d4edda;
+    border: 2px solid #28a745;
+}
+
+.hbd-score-box.hbd-score-medium {
+    background: #fff3cd;
+    border: 2px solid #ffc107;
+}
+
+.hbd-score-box.hbd-score-low {
+    background: #f8d7da;
+    border: 2px solid #dc3545;
+}
+
+.hbd-score-number {
+    font-size: 48px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+.hbd-score-label {
+    font-size: 14px;
+    margin-top: 5px;
+    color: #666;
+}
+
+.hbd-score-status {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.hbd-approved {
+    color: #28a745;
+}
+
+.hbd-not-approved {
+    color: #dc3545;
+}
+
+.hbd-validation-date {
+    text-align: center;
+    margin: 0 0 15px 0;
+    color: #666;
+}
+
+.hbd-validation-actions {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hbd-validation-actions .button {
+    width: 100%;
+}
+
+.hbd-checklist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.hbd-checklist li {
+    padding: 8px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 12px;
+}
+
+.hbd-checklist li:last-child {
+    border-bottom: none;
+}
+
+.hbd-check-ok {
+    color: #28a745;
+}
+
+.hbd-check-fail {
+    color: #dc3545;
+}
+
+.hbd-similarity-alert {
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.hbd-similarity-alert h4 {
+    margin-top: 0;
+}
+
+.hbd-alert-danger {
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+.hbd-alert-info {
+    background: #d1ecf1;
+    border: 1px solid #bee5eb;
+}
+
+.hbd-warning {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.hbd-quick-stats h4 {
+    margin-top: 0;
+}
+
+.hbd-stats-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hbd-stats-table td {
+    padding: 5px 0;
+    font-size: 12px;
+}
+
+.hbd-stats-table td:last-child {
+    text-align: right;
+}
+
+/* ==================================
+   FORM HELPERS
+   ================================== */
+
+.hbd-field-help {
+    display: inline-block;
+    width: 18px;
+    height: 18px;
+    line-height: 18px;
+    text-align: center;
+    border-radius: 50%;
+    background: #2271b1;
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: help;
+    margin-left: 5px;
+}
+
+.hbd-field-group {
+    margin-bottom: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.hbd-field-group h4 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ==================================
+   LOADING STATES
+   ================================== */
+
+.hbd-loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    border-top-color: #2271b1;
+    animation: hbd-spin 0.8s linear infinite;
+}
+
+@keyframes hbd-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* ==================================
+   RESPONSIVE
+   ================================== */
+
+@media screen and (max-width: 782px) {
+    .hbd-tabs-nav {
+        flex-direction: column;
+    }
+
+    .hbd-tabs-nav li a {
+        border-radius: 4px;
+        border: 1px solid #ccc;
+    }
+
+    .hbd-item-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .hbd-stat-row {
+        flex-direction: column;
+    }
+}
+
+/* ==================================
+   PRINT STYLES
+   ================================== */
+
+@media print {
+    .hbd-tabs-nav,
+    .hbd-remove-diferencial,
+    .hbd-remove-item,
+    .hbd-toggle-item {
+        display: none;
+    }
+
+    .hbd-tab-content {
+        border: none;
+        display: block !important;
+    }
+}
